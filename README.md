@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sentiment Analysis — TF-IDF vs BiLSTM
 
 Two sentiment classifiers built and compared head-to-head: a classic
@@ -75,3 +76,6 @@ needed; both training scripts read from that same file.
 - Cross-validation instead of a single train/test split
 - Error analysis notebook on misclassified examples
 - Confidence calibration (temperature scaling)
+=======
+# p3_sentiment_nlp
+>>>>>>> 411454d76084767bca2a89c11530133f73a40d5b
